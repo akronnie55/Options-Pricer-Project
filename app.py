@@ -148,8 +148,9 @@ with tab_price:
 
     if inputs.r_source == "fallback":
         st.warning(
-            "Couldn't get a risk-free rate from FRED (check FRED_API_KEY in .env), "
-            "so r falls back to 0%, which will skew prices.",
+            "Couldn't get a risk-free rate from FRED, so r falls back to 0%, which will "
+            "skew prices. Set FRED_API_KEY in .env when running locally, or in the "
+            "app's Secrets when deployed on Streamlit Community Cloud.",
             icon="⚠️",
         )
     if inputs.sigma_source in SIGMA_NOTES:

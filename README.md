@@ -1,11 +1,15 @@
 # Options Pricer
 
 [![tests](https://github.com/akronnie55/Options-Pricer-Project/actions/workflows/tests.yml/badge.svg)](https://github.com/akronnie55/Options-Pricer-Project/actions/workflows/tests.yml)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://options-pricer-kingston-alexander.streamlit.app/)
 
 Prices real stock options three independent ways and puts the results next to
 what the option is actually trading for. Pick a ticker, an expiry and a strike;
 the app pulls live market data, builds the model inputs, and runs a binomial
 tree, a Monte Carlo simulation and the Black-Scholes formula side by side.
+
+**[Try the live app →](https://options-pricer-kingston-alexander.streamlit.app/)**
+(if nobody has used it in a while it may take about 30 seconds to wake up)
 
 ![Pricing tab](docs/pricing.png)
 
